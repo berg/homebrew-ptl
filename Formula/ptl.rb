@@ -3,28 +3,28 @@
 class Ptl < Formula
   desc "Brother P-Touch label printer CLI"
   homepage "https://github.com/berg/ptl"
-  version "0.1.0"
+  version "0.2.0"
   license "GPL-3.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/berg/ptl/releases/download/v0.1.0/ptl-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "ab9fd02a0ac0857d8a9d4b03dd1713038a4361ea5e2308d85c20503302e6a4bc"
+      url "https://github.com/berg/ptl/releases/download/v0.2.0/ptl-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "a632be6582d41b472aa3b0733051d68b074b5ac941bcd57db251c3f5dce79392"
     end
     on_arm do
-      url "https://github.com/berg/ptl/releases/download/v0.1.0/ptl-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "963c66c14e1a6343f1af087433dedcb5d65a78c41b3eaaf82e2a3d3837331a2e"
+      url "https://github.com/berg/ptl/releases/download/v0.2.0/ptl-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "ca35f4e330e4cae295027c3890a56cfb19273789467721c86ca71ed9a9d75f73"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/berg/ptl/releases/download/v0.1.0/ptl-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9d265795593c2189366ca6673102ac7d79974239ff82e8d548c422ed7cd7abb2"
+      url "https://github.com/berg/ptl/releases/download/v0.2.0/ptl-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c04eb272d89657481520129c3cf12a230c44aa51fa9d65fef402c598657e8f42"
     end
     on_arm do
-      url "https://github.com/berg/ptl/releases/download/v0.1.0/ptl-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5a348e3a756aaf8cc17a0c0651f4ee498d92c7a6af69560a662391d2d6d552d2"
+      url "https://github.com/berg/ptl/releases/download/v0.2.0/ptl-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c7b3061793ce86b16fe6f3f3e216ef56cc2b1d7fb467d5f876feebf0d7f2adab"
     end
   end
 
